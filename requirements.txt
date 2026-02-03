@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+librosa
+pydub
+numpy
+soundfile
+scikit-learn
